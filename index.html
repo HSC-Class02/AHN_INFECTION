@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국내 감염병 통계 대시보드 | 2020–2025</title>
+<style>
+:root{color-scheme:light;--ink:#202b3c;--muted:#64748b;--line:#e5eaf1;--paper:#f5f7fb;--card:#fff;--accent:#2563eb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;line-height:1.6}
+header{background:#17365d;color:white;padding:42px 20px}header .wrap,main{max-width:1120px;margin:auto}header p{margin:8px 0 0;color:#dbeafe}h1{margin:0;font-size:clamp(26px,4vw,38px)}main{padding:28px 20px 56px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:24px}.metric,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 3px 12px #0f172a08}
+.metric small{display:block;color:var(--muted);font-weight:600}.metric strong{font-size:28px;display:block;margin-top:6px}.metric span{font-size:13px;color:var(--muted)}
+section{margin-top:22px}.panel h2{font-size:19px;margin:0 0 4px}.panel p{color:var(--muted);margin:0 0 14px;font-size:14px}.chart{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px;background:white}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.note{background:#eff6ff;border-left:4px solid var(--accent);padding:14px 16px;border-radius:8px;color:#1e3a8a;margin-top:20px;font-size:14px}
+footer{color:var(--muted);font-size:13px;margin-top:26px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}header{padding:32px 20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>국내 감염병 통계 대시보드</h1><p>질병관리청 질병별 연도 통계 기반 · 2020–2025년</p></div></header>
+<main>
+<div class="metrics">
+<div class="metric"><small>2025년 전체 발생 합계</small><strong>121,639건</strong><span>2024년 대비 22.2% 감소</span></div>
+<div class="metric"><small>2025년 제2급 감염병</small><strong>107,869건</strong><span>전체의 약 88.7%</span></div>
+<div class="metric"><small>분석 기간 중 최다 발생 연도</small><strong>2024년</strong><span>156,249건</span></div>
+</div>
+<section class="panel">
+<h2>1. 연도별 감염병 발생 추이</h2><p>2020년부터 2025년까지 전체 발생 합계와 전년 대비 변화를 살펴봅니다.</p>
+<img class="chart" src="charts/chart_annual_cases.svg" alt="2020년부터 2025년까지 연도별 감염병 발생 추이 그래프">
+</section>
+<div class="grid">
+<section class="panel">
+<h2>2. 법정감염병 급수별 발생 현황</h2><p>제1급·제2급·제3급 감염병의 연도별 발생 규모를 비교합니다.</p>
+<img class="chart" src="charts/chart_grade_stacked.svg" alt="제1급 제2급 제3급 감염병 급수별 발생 그래프">
+</section>
+<section class="panel">
+<h2>3. 2025년 감염병 발생 상위 10종</h2><p>2025년 발생 건수가 많은 감염병을 비교합니다.</p>
+<img class="chart" src="charts/chart_top10_2025.svg" alt="2025년 감염병 발생 상위 10종 그래프">
+</section>
+</div>
+<div class="note"><strong>통계 해석 유의사항</strong><br>원자료는 잠정통계이며 추후 변경될 수 있습니다. 원자료의 ‘0’은 환자 발생이 없는 경우, ‘-’는 해당 기간 신고·보고 대상이 아닌 경우를 의미합니다. 감염병별 신고·분류 기준 변경이 연도별 비교에 영향을 줄 수 있습니다. 연령·성별·시도별 세부자료는 이번 분석 파일에 포함되어 있지 않습니다.</div>
+<footer>자료: 질병관리청 감염병포털에서 제공된 질병별 연도 통계(2020–2025) · <a href="ANALYSIS.md">상세 분석 보고서</a> · <a href="data/">원자료 정리 파일</a></footer>
+</main>
+</body>
+</html>
